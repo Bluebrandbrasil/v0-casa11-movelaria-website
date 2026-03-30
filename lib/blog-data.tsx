@@ -14,6 +14,48 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
+    id: 6,
+    slug: "personalizacao-divisao-interna-moveis-planejados-acervo",
+    title: "A Importância de Personalizar a Divisão Interna dos Móveis Planejados",
+    excerpt:
+      "Descubra por que a divisão interna dos móveis planejados deve ser feita sob medida para o seu acervo. Dicas de organização para cozinha planejada e dormitórios.",
+    content: `
+      <h2>Por que o Acervo da Casa Deve ditar o Projeto?</h2>
+      
+      <p>Ao investir em <strong>móveis planejados</strong> ou <strong>móveis sob medida</strong>, a beleza externa é apenas metade do valor. O verdadeiro benefício de um projeto personalizado é a inteligência da sua divisão interna. Um armário bonito, mas com divisões padronizadas, pode se tornar um pesadelo de organização se não for projetado para o acervo real da sua casa.</p>
+      
+      <p>Cada pessoa possui necessidades diferentes. Quem tem muitos sapatos precisa de prateleiras com alturas específicas; quem possui muitos vestidos longos precisa de um cabideiro mais alto. Um projeto de <strong>cozinha planejada para apartamento</strong> que não considera o tamanho da sua batedeira ou da sua airfryer acaba gerando balcões entulhados e falta de praticidade.</p>
+      
+      <p>Seja em <strong>móveis em São Bernardo</strong> ou em residências de alto padrão, a personalização interna é o que garante que cada item tenha o seu lugar, facilitando a limpeza e a manutenção da ordem no dia a dia.</p>
+      
+      <h3>Otimização em Cidades do ABC</h3>
+      
+      <p>Para quem busca <strong>móveis planejados em Santo André</strong> ou <strong>móveis planejados em São Caetano do Sul</strong>, a otimização de espaço é vital, especialmente em apartamentos modernos.</p>
+      
+      <p><strong>Gavetas com Divisores:</strong> Essenciais para talheres, joias ou maquiagem.</p>
+      
+      <p><strong>Prateleiras Ajustáveis:</strong> Permitem que o móvel evolua conforme suas necessidades mudam.</p>
+      
+      <p><strong>Nichos Específicos:</strong> Projetados para eletrodomésticos, garantindo uma <strong>cozinha planejada</strong> sempre limpa visualmente.</p>
+      
+      <h3>Funcionalidade e Produtividade</h3>
+      
+      <p>Um móvel planejado de acordo com seu acervo economiza tempo. Você não perde minutos valiosos procurando objetos escondidos no fundo de prateleiras profundas demais. O design inteligente foca no "alcance fácil", colocando o que você mais usa na altura dos olhos e das mãos.</p>
+      
+      <p>Investir em um projeto profissional significa garantir que o seu móvel trabalhe para você, e não o contrário. Antes de fechar sua <strong>cozinha planejada</strong>, faça um inventário do que você realmente precisa guardar.</p>
+      
+      <h3>Conclusão</h3>
+      
+      <p>Na Casa11, desenvolvemos projetos personalizados que consideram todos esses aspectos, garantindo que seu ambiente seja funcional, esteticamente agradável e alinhado às suas necessidades. Entre em contato conosco e transforme seu espaço!</p>
+    `,
+    image: "/blog-post-6.jpg",
+    author: "Bruna - Arquiteta",
+    authorImage: "/bruna-arquiteta.png",
+    date: "30 de Março, 2026",
+    category: "Organização",
+    readTime: "4 min",
+  },
+  {
     id: 5,
     slug: "projeto-cores-moveis-planejados-cozinha-apartamento",
     title: "O Papel das Cores e a Importância de um Projeto de Móveis Planejados Bem Elaborado",
